@@ -1,0 +1,23 @@
+[
+    {
+        "sequence": "sequence_002",
+        "path": "d:/detection_msin/data/mock_anti_uav\\sequence_002",
+        "frames": 90,
+        "resolution": "640x480",
+        "category": "mock_drone"
+    },
+    {
+        "sequence": "sequence_001",
+        "path": "d:/detection_msin/data/mock_anti_uav\\sequence_001",
+        "frames": 90,
+        "resolution": "640x480",
+        "category": "mock_drone"
+    },
+    {
+        "sequence": "sequence_005",
+        "path": "d:/detection_msin/data/mock_anti_uav\\sequence_005",
+        "frames": 90,
+        "resolution": "640x480",
+        "category": "mock_drone"
+    }
+]

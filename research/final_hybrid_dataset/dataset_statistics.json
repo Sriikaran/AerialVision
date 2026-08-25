@@ -1,0 +1,10 @@
+{
+    "original_images": 34655,
+    "sliced_images_generated": 118564,
+    "positive_slices": 14933,
+    "negative_slices_generated": 103631,
+    "negative_slices_retained": 1493,
+    "final_hybrid_size": 51081,
+    "annotation_retention": 1.0,
+    "hardlinks_created": 34655
+}

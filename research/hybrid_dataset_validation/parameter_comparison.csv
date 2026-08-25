@@ -1,0 +1,10 @@
+overlap,visibility,retention,area_retention,empty_ratio,total_slices,score,json_path,run_dir
+0.1,0.4,1.0,1.0,0.6968011126564673,1438,13.606397774687066,research\hybrid_dataset_validation\run_ov0.1_vis0.4\sliced_coco.json,research\hybrid_dataset_validation\run_ov0.1_vis0.4
+0.1,0.5,1.0,1.0,0.6968011126564673,1438,13.606397774687066,research\hybrid_dataset_validation\run_ov0.1_vis0.5\sliced_coco.json,research\hybrid_dataset_validation\run_ov0.1_vis0.5
+0.1,0.6,1.0,1.0,0.6968011126564673,1438,13.606397774687066,research\hybrid_dataset_validation\run_ov0.1_vis0.6\sliced_coco.json,research\hybrid_dataset_validation\run_ov0.1_vis0.6
+0.2,0.4,1.0,1.0,0.7081659973226239,1494,13.583668005354752,research\hybrid_dataset_validation\run_ov0.2_vis0.4\sliced_coco.json,research\hybrid_dataset_validation\run_ov0.2_vis0.4
+0.2,0.5,1.0,1.0,0.7081659973226239,1494,13.583668005354752,research\hybrid_dataset_validation\run_ov0.2_vis0.5\sliced_coco.json,research\hybrid_dataset_validation\run_ov0.2_vis0.5
+0.2,0.6,1.0,1.0,0.7081659973226239,1494,13.583668005354752,research\hybrid_dataset_validation\run_ov0.2_vis0.6\sliced_coco.json,research\hybrid_dataset_validation\run_ov0.2_vis0.6
+0.3,0.4,1.0,1.0,0.7417061611374408,1688,13.516587677725118,research\hybrid_dataset_validation\run_ov0.3_vis0.4\sliced_coco.json,research\hybrid_dataset_validation\run_ov0.3_vis0.4
+0.3,0.5,1.0,1.0,0.7417061611374408,1688,13.516587677725118,research\hybrid_dataset_validation\run_ov0.3_vis0.5\sliced_coco.json,research\hybrid_dataset_validation\run_ov0.3_vis0.5
+0.3,0.6,1.0,1.0,0.7417061611374408,1688,13.516587677725118,research\hybrid_dataset_validation\run_ov0.3_vis0.6\sliced_coco.json,research\hybrid_dataset_validation\run_ov0.3_vis0.6

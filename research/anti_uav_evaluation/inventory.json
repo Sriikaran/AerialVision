@@ -1,0 +1,72 @@
+[
+    {
+        "sequence": "sequence_001",
+        "path": "d:/detection_msin/data/mock_anti_uav\\sequence_001",
+        "frames": 90,
+        "resolution": "640x480",
+        "category": "mock_drone"
+    },
+    {
+        "sequence": "sequence_002",
+        "path": "d:/detection_msin/data/mock_anti_uav\\sequence_002",
+        "frames": 90,
+        "resolution": "640x480",
+        "category": "mock_drone"
+    },
+    {
+        "sequence": "sequence_003",
+        "path": "d:/detection_msin/data/mock_anti_uav\\sequence_003",
+        "frames": 90,
+        "resolution": "640x480",
+        "category": "mock_drone"
+    },
+    {
+        "sequence": "sequence_004",
+        "path": "d:/detection_msin/data/mock_anti_uav\\sequence_004",
+        "frames": 90,
+        "resolution": "640x480",
+        "category": "mock_drone"
+    },
+    {
+        "sequence": "sequence_005",
+        "path": "d:/detection_msin/data/mock_anti_uav\\sequence_005",
+        "frames": 90,
+        "resolution": "640x480",
+        "category": "mock_drone"
+    },
+    {
+        "sequence": "sequence_006",
+        "path": "d:/detection_msin/data/mock_anti_uav\\sequence_006",
+        "frames": 90,
+        "resolution": "640x480",
+        "category": "mock_drone"
+    },
+    {
+        "sequence": "sequence_007",
+        "path": "d:/detection_msin/data/mock_anti_uav\\sequence_007",
+        "frames": 90,
+        "resolution": "640x480",
+        "category": "mock_drone"
+    },
+    {
+        "sequence": "sequence_008",
+        "path": "d:/detection_msin/data/mock_anti_uav\\sequence_008",
+        "frames": 90,
+        "resolution": "640x480",
+        "category": "mock_drone"
+    },
+    {
+        "sequence": "sequence_009",
+        "path": "d:/detection_msin/data/mock_anti_uav\\sequence_009",
+        "frames": 90,
+        "resolution": "640x480",
+        "category": "mock_drone"
+    },
+    {
+        "sequence": "sequence_010",
+        "path": "d:/detection_msin/data/mock_anti_uav\\sequence_010",
+        "frames": 90,
+        "resolution": "640x480",
+        "category": "mock_drone"
+    }
+]

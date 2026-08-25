@@ -1,0 +1,42 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data and Models
+data/
+datasets/
+hybrid_dataset/
+*.pth
+*.pt
+*.onnx
+
+# Outputs and Work Dirs
+work_dirs/
+production/
+reports/
+reports2/
+benchmarks/
+paper_figures/
+ablation/
+experiments/
+
+# Logs and Media
+*.log
+*.mp4
+*.avi
+*.exe
+*.webm
+
+# Virtual Environment
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# IDEs and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

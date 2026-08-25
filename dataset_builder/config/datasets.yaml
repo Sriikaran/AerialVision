@@ -1,0 +1,87 @@
+# Master Dataset V2 Configuration
+version: 1.0
+output_dir: "datasets"
+master_prefix: "master_v"
+global_split_ratio:
+  train: 0.8
+  val: 0.1
+  test: 0.1
+
+datasets:
+  - id: "dataset_1_current"
+    enabled: false
+    source_type: "local"
+    path: "datasets/dataset_1"
+    format: "yolo"
+    categories: ["Drone", "Bird"]
+    split_strategy: "random"
+    taxonomy_mapping:
+      "Drone": "Drone"
+      "Aerial Object": "Drone"
+
+  - id: "dataset_2_visiodect"
+    enabled: true
+    source_type: "kaggle"
+    path: "simeonajakwe/visiodect-for-scenario-based-multi-drone-detection"
+    format: "yolo" # Assuming YOLO format commonly found on Kaggle, to be converted
+    split_strategy: "random"
+    taxonomy_mapping:
+      "drone": "Drone"
+      "bird": "Bird"
+      
+  - id: "dataset_3_visdrone"
+    enabled: false
+    source_type: "kaggle"
+    path: "banuprasadb/visdrone-dataset"
+    format: "yolo" # Custom YOLO/TXT format
+    split_strategy: "random"
+    taxonomy_mapping:
+      "pedestrian": null # Drop
+      "people": null
+      "bicycle": null
+      "car": null
+      "van": null
+      "truck": null
+      "tricycle": null
+      "awning-tricycle": null
+      "bus": null
+      "motor": null
+      "others": null
+      # We map VisDrone categories to Drop except if there's drones/birds.
+      # VisDrone mainly has ground vehicles and pedestrians. Wait, VisDrone might not be drone DETECTION but DRONE-CAPTURED.
+      # But user wants aerial objects. We'll map accordingly or drop irrelevant classes.
+      "drone": "Drone"
+
+  - id: "dataset_4_bird_vs_drone"
+    enabled: true
+    source_type: "kaggle"
+    path: "romsham/dronevsbird-foryolo"
+    format: "yolo" 
+    split_strategy: "random"
+    taxonomy_mapping:
+      "0": "Drone"
+      "1": "Bird"
+
+  - id: "dataset_5_4k_eo_uav"
+    enabled: false
+    source_type: "kaggle"
+    path: "nelyg8002000/4k-eo-uav-videos"
+    format: "video"
+    split_strategy: "video-aware"
+    video_extraction:
+      fps: 2
+      perceptual_hash_filter: true
+    taxonomy_mapping:
+      "uav": "Drone"
+
+  - id: "dataset_6_dut_anti_uav"
+    enabled: false
+    source_type: "manual"
+    path: "datasets/DUT-Anti-UAV"
+    format: "video"
+    split_strategy: "video-aware"
+    video_extraction:
+      fps: 2
+      perceptual_hash_filter: true
+    taxonomy_mapping:
+      "uav": "Drone"

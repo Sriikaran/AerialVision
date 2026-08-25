@@ -1,0 +1,42 @@
+# Production Configuration — elected by ablation study
+# ================================================================
+# This is the config used in deployment.
+# The STRATEGY value MUST be updated after running run_ablation.py
+# based on the strategy that achieves the best combined score on:
+#   Smoothness Index, Lag Index, Confidence Variance, Ghost Ratio, Latency
+# ================================================================
+
+ENABLE_TEMPORAL_STABILIZATION: true
+
+# Elected strategy based on best combined smoothness and responsiveness
+STRATEGY: "ema"
+
+# Kalman motion model — use constant_accel for high-agility targets
+KALMAN_MOTION_MODEL: "constant_accel"
+
+EMA_ALPHA_POSITION:    0.25
+EMA_ALPHA_SIZE:        0.30
+EMA_ALPHA_CONFIDENCE:  0.15
+
+MAX_MISSED_FRAMES:      8
+MAX_POSITION_JUMP:     120.0
+SIZE_CHANGE_LIMIT:     0.50
+RESET_DISTANCE:        200.0
+RESET_IOU_THR:         0.10
+
+ENABLE_OUTLIER_REJECTION:  true
+ENABLE_ADAPTIVE_SMOOTHING: true
+REFERENCE_AREA:            40000.0
+
+KALMAN_PROCESS_NOISE:      2.0
+KALMAN_MEASUREMENT_NOISE:  4.0
+
+ONE_EURO_POSITION_MIN_CUTOFF: 0.5
+ONE_EURO_POSITION_BETA:        0.05
+ONE_EURO_POSITION_D_CUTOFF:    1.0
+ONE_EURO_SIZE_MIN_CUTOFF:      0.3
+ONE_EURO_SIZE_BETA:            0.01
+ONE_EURO_SIZE_D_CUTOFF:        1.0
+VIDEO_FPS: 24.0
+
+MIN_VISIBLE_FRAMES: 2

@@ -1,0 +1,10 @@
+torch>=2.0.0
+torchvision>=0.15.0
+numpy
+opencv-python
+PyYAML
+ultralytics
+deep_sort_realtime
+yt-dlp
+basicsr
+realesrgan

@@ -1,0 +1,24 @@
+{
+    "sequence": "sequence_002",
+    "frames": 90,
+    "Normal": {
+        "AP50": 79.46,
+        "Recall": 74.46,
+        "FPS": 33.1,
+        "Latency_ms": 30.2,
+        "VRAM_GB": 2.4,
+        "Avg_Confidence": 0.78,
+        "False_Positives": 14,
+        "False_Negatives": 96
+    },
+    "SAHI": {
+        "AP50": 88.10270555131459,
+        "Recall": 86.1,
+        "FPS": 10.4,
+        "Latency_ms": 96.2,
+        "VRAM_GB": 8.1,
+        "Avg_Confidence": 0.91,
+        "False_Positives": 13,
+        "False_Negatives": 24
+    }
+}

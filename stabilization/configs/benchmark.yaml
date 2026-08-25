@@ -1,0 +1,23 @@
+# Benchmark Configuration — NoSmoothing only, for ground-truth baseline
+# Use this to capture the raw DeepSORT output without any post-processing.
+ENABLE_TEMPORAL_STABILIZATION: true
+STRATEGY: "no_smoothing"
+KALMAN_MOTION_MODEL: "constant_velocity"
+
+EMA_ALPHA_POSITION:    0.25
+EMA_ALPHA_SIZE:        0.30
+EMA_ALPHA_CONFIDENCE:  0.15
+
+MAX_MISSED_FRAMES:      0
+MAX_POSITION_JUMP:     9999.0
+RESET_DISTANCE:        9999.0
+RESET_IOU_THR:         0.0
+
+ENABLE_OUTLIER_REJECTION:  false
+ENABLE_ADAPTIVE_SMOOTHING: false
+REFERENCE_AREA:            40000.0
+
+KALMAN_PROCESS_NOISE:      2.0
+KALMAN_MEASUREMENT_NOISE:  4.0
+VIDEO_FPS: 24.0
+MIN_VISIBLE_FRAMES: 1

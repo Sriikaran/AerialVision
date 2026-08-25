@@ -1,0 +1,53 @@
+{
+    "val": {
+        "images": 4332,
+        "annotations": 5791,
+        "width": {
+            "mean": 198.99926837636252,
+            "median": 199.0
+        },
+        "height": {
+            "mean": 188.2274401084464,
+            "median": 185.0
+        },
+        "area": {
+            "mean": 41715.688269240665,
+            "median": 35640.0
+        },
+        "aspect_ratio": {
+            "mean": 1.2544246116347815,
+            "median": 1.0845771144278606
+        },
+        "size_distribution": {
+            "small": 0.4662407183560697,
+            "medium": 14.47073044379209,
+            "large": 85.06302883785185
+        }
+    },
+    "test": {
+        "images": 4332,
+        "annotations": 5857,
+        "width": {
+            "mean": 201.59105534669476,
+            "median": 203.0
+        },
+        "height": {
+            "mean": 190.60435589082445,
+            "median": 187.808085
+        },
+        "area": {
+            "mean": 42523.671782708036,
+            "median": 37088.0
+        },
+        "aspect_ratio": {
+            "mean": 1.237189902111571,
+            "median": 1.0842166945621445
+        },
+        "size_distribution": {
+            "small": 0.35854533037391156,
+            "medium": 13.55642820556599,
+            "large": 86.08502646406009
+        }
+    },
+    "real_world": null
+}

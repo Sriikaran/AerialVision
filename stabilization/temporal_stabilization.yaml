@@ -1,0 +1,99 @@
+# Temporal Stabilization Configuration
+# ============================================================
+# All parameters documented inline.
+# Switch STRATEGY to run a different ablation arm.
+# ============================================================
+
+# --- Master switch ---
+ENABLE_TEMPORAL_STABILIZATION: true
+
+# --- Strategy selection ---
+# Options: no_smoothing | ema | kalman_ema | one_euro
+STRATEGY: "ema"
+
+# ============================================================
+# EMA Parameters (used by EMAStabilizer and KalmanEMAStabilizer)
+# ============================================================
+
+# Position EMA factor (0=no update, 1=raw, 0.25=balanced)
+EMA_ALPHA_POSITION: 0.25
+
+# Size (w, h) EMA factor — controls breathing dampening
+EMA_ALPHA_SIZE: 0.30
+
+# Confidence display EMA — only affects text overlay, not detection logic
+EMA_ALPHA_CONFIDENCE: 0.15
+
+# ============================================================
+# Ghost Frame Parameters
+# ============================================================
+
+# Frames to continue rendering after a missed detection (ghost box)
+MAX_MISSED_FRAMES: 8
+
+# ============================================================
+# Outlier Rejection
+# ============================================================
+
+ENABLE_OUTLIER_REJECTION: true
+
+# Single-frame center jump (pixels) above this → treat as outlier, skip update
+MAX_POSITION_JUMP: 120.0
+
+# Fractional size change above this → treat as outlier
+SIZE_CHANGE_LIMIT: 0.50
+
+# ============================================================
+# Auto-Reset Logic
+# ============================================================
+
+# Center jump (pixels) AND IoU below threshold → treat as genuinely new object
+RESET_DISTANCE: 200.0
+RESET_IOU_THR: 0.10
+
+# ============================================================
+# Adaptive Smoothing
+# ============================================================
+
+ENABLE_ADAPTIVE_SMOOTHING: true
+
+# Reference area for adaptive alpha normalization (pixels²)
+# Set to typical drone bounding-box area in the SR upscaled frame
+REFERENCE_AREA: 40000.0
+
+# ============================================================
+# Kalman Filter Parameters (KalmanEMAStabilizer only)
+# ============================================================
+
+ENABLE_KALMAN: true
+
+# Process noise — higher = trust motion model less, adapt faster
+KALMAN_PROCESS_NOISE: 2.0
+
+# Measurement noise — higher = trust detector less, smoother but more lag
+KALMAN_MEASUREMENT_NOISE: 4.0
+
+# ============================================================
+# One Euro Filter Parameters (OneEuroStabilizer only)
+# ============================================================
+
+# Minimum cutoff frequency (Hz) — controls resting smoothness
+# Lower = smoother when still (typical range: 0.3 – 2.0)
+ONE_EURO_MIN_CUTOFF: 0.5
+
+# Speed coefficient — how fast cutoff rises with velocity
+# Higher = less lag during fast motion (typical range: 0.01 – 0.3)
+ONE_EURO_BETA: 0.05
+
+# Derivative filter cutoff — usually fixed at 1.0 Hz
+ONE_EURO_D_CUTOFF: 1.0
+
+# Video FPS — required for 1€ filter frequency calculations
+VIDEO_FPS: 24.0
+
+# ============================================================
+# Display / Minimum Visibility
+# ============================================================
+
+# Suppress rendering of tracks confirmed fewer than N frames (avoid flash)
+MIN_VISIBLE_FRAMES: 2
