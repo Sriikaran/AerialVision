@@ -10,6 +10,7 @@ hybrid_dataset/
 *.pth
 *.pt
 *.onnx
+*.zip
 
 # Outputs and Work Dirs
 work_dirs/
