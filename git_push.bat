@@ -1,4 +1,6 @@
 @echo off
+:: Ensure we are executing in the script's directory
+cd /d "%~dp0"
 echo ===================================================
 echo     AerialVision Git Push Helper
 echo ===================================================
