@@ -39,7 +39,7 @@ echo.
 echo NOTE: A GitHub authentication window may appear if you are not logged in.
 echo Push operation starting...
 git branch -M main
-git push -u origin main
+git push -u origin main --force
 
 echo.
 echo Done! If push was successful, your project is now live on GitHub.
